@@ -1,6 +1,7 @@
 "use client";
 
 import { useExploration } from "@/lib/explorationState";
+import ThemeToggle from "./ThemeToggle";
 
 export default function MissionHeader() {
   const status = useExploration((s) => s.status);
@@ -32,6 +33,7 @@ export default function MissionHeader() {
             {status}
           </span>
         </div>
+        <ThemeToggle />
       </div>
     </header>
   );
