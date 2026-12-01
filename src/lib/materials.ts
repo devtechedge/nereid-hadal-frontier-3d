@@ -73,7 +73,7 @@ export function getMaterials(): SceneMaterials {
     cyanGlow: new THREE.MeshStandardMaterial({
       color: "#1a5f6d",
       emissive: "#4fe3ff",
-      emissiveIntensity: 2.4,
+      emissiveIntensity: 1.2,
       roughness: 0.3,
       metalness: 0.1,
     }),
