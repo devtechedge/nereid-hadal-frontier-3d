@@ -22,10 +22,10 @@ export default function SceneControls() {
         <div className="control-group">
           <div className="control-label">Operation Mode</div>
           <div className="btn-row">
-            <button className={`btn${mode === "orbit" ? " active" : ""}`} onClick={() => setMode("orbit")}>
+            <button data-testid="mode-orbit" className={`btn${mode === "orbit" ? " active" : ""}`} onClick={() => setMode("orbit")}>
               Orbit
             </button>
-            <button className={`btn${mode === "pilot" ? " active" : ""}`} onClick={() => setMode("pilot")}>
+            <button data-testid="mode-pilot" className={`btn${mode === "pilot" ? " active" : ""}`} onClick={() => setMode("pilot")}>
               Pilot
             </button>
           </div>
@@ -34,10 +34,10 @@ export default function SceneControls() {
         <div className="control-group">
           <div className="control-label">Forward Spotlights</div>
           <div className="btn-row">
-            <button className={`btn${spotlightsOn ? " active" : ""}`} onClick={toggleSpotlights}>
+            <button data-testid="lights-toggle" className={`btn${spotlightsOn ? " active" : ""}`} onClick={toggleSpotlights}>
               {spotlightsOn ? "Lights On" : "Lights Off"}
             </button>
-            <button className="btn amber" onClick={triggerSonar}>
+            <button data-testid="sonar-pulse" className="btn amber" onClick={triggerSonar}>
               Sonar Pulse
             </button>
           </div>

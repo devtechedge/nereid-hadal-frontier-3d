@@ -16,7 +16,7 @@ export default function DiscoveryLog() {
     <section className="hud-panel">
       <div className="panel-head">
         <span className="panel-title">Discovery Log</span>
-        <span className="panel-index">{done} / {TARGET_IDS.length}</span>
+        <span className="panel-index" data-testid="discovery-count">{done} / {TARGET_IDS.length}</span>
       </div>
       <div className="panel-body">
         <div className="bar-track" style={{ marginBottom: 10 }}>
@@ -45,6 +45,7 @@ export default function DiscoveryLog() {
                   </span>
                 </button>
                 <button
+                  data-testid={`scan-${id}`}
                   className={`btn${scanned[id] ? " active" : ""}`}
                   onClick={() => scanTarget(id)}
                   disabled={scanned[id]}

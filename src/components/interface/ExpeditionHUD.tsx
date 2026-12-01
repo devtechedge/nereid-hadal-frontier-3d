@@ -35,6 +35,7 @@ export default function ExpeditionHUD() {
         {CAMERA_PRESETS.map((preset, index) => (
           <button
             key={preset.id}
+            data-testid={`preset-${preset.id}`}
             className={`btn preset-btn${presetId === preset.id ? " active" : ""}`}
             onClick={() => setPreset(preset.id)}
             title={preset.caption}

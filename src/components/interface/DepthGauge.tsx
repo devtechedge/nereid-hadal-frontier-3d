@@ -16,7 +16,7 @@ export default function DepthGauge() {
         <span className="panel-index">01</span>
       </div>
       <div className="panel-body">
-        <div className="readout-large">
+        <div className="readout-large" data-testid="depth-readout">
           {Math.round(depth).toLocaleString("en-US")}
           <span className="readout-unit">m</span>
         </div>
