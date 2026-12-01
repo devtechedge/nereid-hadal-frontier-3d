@@ -6,7 +6,11 @@ NEREID is a cinematic, interactive deep-ocean exploration experience. You remote
 
 Everything in the scene is generated procedurally in the browser. There are no downloaded 3D models, no remote textures, no backend, no database and no required environment variables.
 
-![Mission Overview](docs/screenshots/01-overview.png)
+![Mission Overview](docs/screenshots/01-overview.jpg)
+
+| ROV inspection | Black smoker | Life around the vents |
+| --- | --- | --- |
+| ![ROV](docs/screenshots/02-rov-inspection.jpg) | ![Smoker](docs/screenshots/03-black-smoker.jpg) | ![Fauna](docs/screenshots/04-marine-life.jpg) |
 
 ## Main visual concept
 

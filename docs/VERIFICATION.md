@@ -19,6 +19,8 @@ Performed against the production build in Chromium through the in-app browser:
 - All three discovery scans update the log to 3 / 3 and open field notes.
 - Pilot mode responds to keyboard input; depth changed from 3,800 m to 3,790 m while ascending.
 
+Screenshots from the final production build are in `docs/screenshots/`: overview, ROV inspection, black smoker and marine life.
+
 ## Limits
 
 Screenshots were captured from the running application but pixel content was reviewed by the author of this document only through the captured images, not through an automated visual regression suite. No physical mobile device test, no numeric performance benchmark and no Lighthouse run were performed. These are not claimed as passing checks.
