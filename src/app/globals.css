@@ -1,4 +1,5 @@
 :root {
+  color-scheme: dark;
   --navy-900: #03101a;
   --navy-800: #061a27;
   --navy-700: #0a2635;
@@ -11,6 +12,43 @@
   --muted: #7b98a6;
   --mono: "SFMono-Regular", "Cascadia Code", "Consolas", "Liberation Mono", monospace;
   --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --navy-900: #dfe6ec;
+  --navy-800: #eef3f6;
+  --navy-700: #d3dee6;
+  --line: rgba(28, 62, 80, 0.24);
+  --line-strong: rgba(28, 62, 80, 0.46);
+  --cyan: #0b6b82;
+  --cyan-dim: #357c8f;
+  --amber: #955510;
+  --text: #172733;
+  --muted: #55707e;
+}
+
+[data-theme="light"] .hud-panel {
+  background: linear-gradient(150deg, rgba(242, 247, 250, 0.93), rgba(220, 232, 239, 0.87));
+}
+
+[data-theme="light"] .target-item {
+  border-color: rgba(28, 62, 80, 0.18);
+  background: rgba(255, 255, 255, 0.45);
+}
+
+[data-theme="light"] .target-item.scanned,
+[data-theme="light"] .btn.active {
+  background: rgba(125, 196, 214, 0.28);
+}
+
+[data-theme="light"] .telemetry-row {
+  border-bottom-color: rgba(28, 62, 80, 0.12);
+}
+
+[data-theme="light"] .bar-track,
+[data-theme="light"] .slider {
+  background: rgba(28, 62, 80, 0.16);
 }
 
 * {
@@ -650,6 +688,110 @@ input {
   color: var(--muted);
   letter-spacing: 0.06em;
   line-height: 1.6;
+}
+
+/* Overlay scrollbars: invisible until the pointer is inside that pane. */
+.left-column,
+.right-column,
+.target-info .panel-body,
+.preset-bar {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.left-column:hover,
+.left-column:focus-within,
+.right-column:hover,
+.right-column:focus-within,
+.target-info .panel-body:hover,
+.target-info .panel-body:focus-within,
+.preset-bar:hover,
+.preset-bar:focus-within {
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+.left-column::-webkit-scrollbar,
+.right-column::-webkit-scrollbar,
+.target-info .panel-body::-webkit-scrollbar,
+.preset-bar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.left-column::-webkit-scrollbar-thumb,
+.right-column::-webkit-scrollbar-thumb,
+.target-info .panel-body::-webkit-scrollbar-thumb,
+.preset-bar::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 3px;
+}
+
+.left-column:hover::-webkit-scrollbar-thumb,
+.left-column:focus-within::-webkit-scrollbar-thumb,
+.right-column:hover::-webkit-scrollbar-thumb,
+.right-column:focus-within::-webkit-scrollbar-thumb,
+.target-info .panel-body:hover::-webkit-scrollbar-thumb,
+.target-info .panel-body:focus-within::-webkit-scrollbar-thumb,
+.preset-bar:hover::-webkit-scrollbar-thumb,
+.preset-bar:focus-within::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+}
+
+.left-column::-webkit-scrollbar-button,
+.right-column::-webkit-scrollbar-button,
+.target-info .panel-body::-webkit-scrollbar-button,
+.preset-bar::-webkit-scrollbar-button {
+  display: none;
+}
+
+.theme-toggle {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  position: relative;
+  color: var(--cyan);
+  background: rgba(12, 48, 64, 0.32);
+  border: 1px solid var(--line-strong);
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+
+.theme-toggle:hover {
+  background: rgba(30, 92, 110, 0.5);
+  color: var(--text);
+}
+
+.theme-icon {
+  position: absolute;
+  transition: opacity 0.3s ease, transform 0.3s ease, filter 0.3s ease;
+}
+
+.theme-sun {
+  opacity: 0;
+  transform: scale(0.25);
+  filter: blur(4px);
+}
+
+.theme-moon {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+}
+
+[data-theme="light"] .theme-sun {
+  opacity: 1;
+  transform: scale(1);
+  filter: blur(0);
+}
+
+[data-theme="light"] .theme-moon {
+  opacity: 0;
+  transform: scale(0.25);
+  filter: blur(4px);
 }
 
 @media (max-width: 980px) {
