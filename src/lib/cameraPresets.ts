@@ -20,8 +20,8 @@ export const CAMERA_PRESETS: CameraPreset[] = [
     id: "rov",
     label: "ROV Inspection",
     caption: "Close study of the research vehicle",
-    position: [3.6, 7.6, 6.4],
-    target: [8.2, 5.1, 7.4],
+    position: [3.0, 7.8, 6.0],
+    target: [7.2, 5.1, 7.4],
     fov: 45,
   },
   {
