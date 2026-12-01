@@ -345,7 +345,7 @@ export default function ResearchSubmersible() {
             <cylinderGeometry args={[0.17, 0.22, 0.34, 14]} />
           </mesh>
           <mesh position={[0, 0, 0.19]} material={spotlightsOn ? materials.cyanGlow : materials.polymer}>
-            <sphereGeometry args={[0.15, 14, 10]} />
+            <sphereGeometry args={[0.11, 14, 10]} />
           </mesh>
           <group position={[0, 0, 0.25]}>
             <LightBeam color="#a6ecff" opacity={spotlightsOn ? 0.07 * intensity : 0} />
